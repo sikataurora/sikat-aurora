@@ -32,7 +32,7 @@ import {
 import { cn } from "@/lib/utils";
 import { PHOTOS, PROGRAM_PHOTOS } from "@/lib/photos";
 import { VOLUNTEERS, ROSTER_IS_EMPTY, slugify } from "@/lib/volunteers";
-import { FORMER_COHORTS, FOUNDERS } from "@/lib/formerVolunteers";
+import { FORMER_COHORTS } from "@/lib/formerVolunteers";
 import { LEADERS } from "@/lib/leaders";
 import {
   POSTS,
@@ -2396,91 +2396,6 @@ function FormerCohort({ cohort, defaultOpen = false }) {
   );
 }
 
-// Color themes cycling through the signature colors of the Síkat-Aurora Inc. logo
-const FOUNDER_CARD_BG = [
-  { bg: "bg-[#BD0005]", text: "text-white", pattern: "stroke-white/25", hoverBg: "bg-[#BD0005]/95" }, // 0: RJ Belen (Crimson Red)
-  { bg: "bg-[#EC670A]", text: "text-white", pattern: "stroke-white/25", hoverBg: "bg-[#EC670A]/95" }, // 1: Rachelle Ann Imperial (Primary Orange)
-  { bg: "bg-[#9DD4F2]", text: "text-navy", pattern: "stroke-navy/25", hoverBg: "bg-[#9DD4F2]/95" },   // 2: Reaiah Codiapit (Sky Blue)
-  { bg: "bg-[#006B1E]", text: "text-white", pattern: "stroke-white/25", hoverBg: "bg-[#006B1E]/95" }, // 3: Crystal Lei Pena (Forest Green)
-  { bg: "bg-[#FBC21B]", text: "text-navy", pattern: "stroke-navy/25", hoverBg: "bg-[#FBC21B]/95" },  // 4: Geraldine Guerrero (Sun Gold)
-  { bg: "bg-[#1D4A6F]", text: "text-white", pattern: "stroke-white/25", hoverBg: "bg-[#1D4A6F]/95" }, // 5: Julie May Pecson (Deep Navy)
-  { bg: "bg-[#BD0005]", text: "text-white", pattern: "stroke-white/25", hoverBg: "bg-[#BD0005]/95" }, // 6: Ryan Angelo Caliwag (Crimson Red)
-];
-
-function FounderCard({ founder, index }) {
-  const theme = FOUNDER_CARD_BG[index % FOUNDER_CARD_BG.length];
-  const bioText =
-    founder.bio ||
-    `Co-founder of Síkat-Aurora Inc.; youth leader championing educational development and community empowerment across Aurora Province.`;
-
-  return (
-    <div className="group flex w-full flex-col items-center text-center">
-      {/* Smaller Rounded Rectangular Card */}
-      <div
-        className={cn(
-          "relative aspect-[4/4.2] w-full overflow-hidden rounded-xl shadow-sm",
-          theme.bg
-        )}
-      >
-        {/* Organic Fingerprint / Wave SVG Line Pattern */}
-        <svg
-          className="pointer-events-none absolute inset-0 z-0 h-full w-full opacity-35"
-          viewBox="0 0 200 220"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M -20 110 C 20 40, 180 40, 220 110 C 180 180, 20 180, -20 110"
-            className={theme.pattern}
-            strokeWidth="3"
-          />
-          <path
-            d="M -40 110 C 10 20, 190 20, 240 110 C 190 200, 10 200, -40 110"
-            className={theme.pattern}
-            strokeWidth="2.5"
-          />
-          <path
-            d="M 0 110 C 30 60, 170 60, 200 110 C 170 160, 30 160, 0 110"
-            className={theme.pattern}
-            strokeWidth="2"
-          />
-          <circle cx="100" cy="110" r="35" className={theme.pattern} strokeWidth="2" />
-          <circle cx="100" cy="110" r="65" className={theme.pattern} strokeWidth="2" />
-          <circle cx="100" cy="110" r="95" className={theme.pattern} strokeWidth="2" />
-        </svg>
-
-        {/* Photo */}
-        {founder.photo ? (
-          <img
-            src={founder.photo}
-            alt={founder.name}
-            loading="lazy"
-            className="relative z-10 h-full w-full object-cover"
-          />
-        ) : (
-          <div className="relative z-10 flex h-full w-full flex-col items-center justify-center p-3 text-center">
-            <span className={cn("text-2xl font-extrabold tracking-wider opacity-90", theme.text)}>
-              {founder.initials}
-            </span>
-          </div>
-        )}
-      </div>
-
-      {/* Label under card */}
-      <div className="mt-2.5 flex flex-col items-center text-center">
-        {founder.role && (
-          <p className="text-[0.64rem] font-extrabold uppercase tracking-[0.06em] text-navy/70">
-            {founder.role}
-          </p>
-        )}
-        <h4 className="mt-0.5 text-[0.88rem] font-bold leading-tight text-navy">
-          {founder.name}
-        </h4>
-      </div>
-    </div>
-  );
-}
-
 // Past leadership, grouped by term year, shown as collapsible lists.
 function FormerVolunteers() {
   return (
@@ -2492,16 +2407,6 @@ function FormerVolunteers() {
           lead="The former executives and directors who steered Síkat-Aurora Inc. in earlier terms and paved the way for the team leading it today."
           className="mb-12"
         />
-
-        {FOUNDERS.length > 0 && (
-          <div className="mb-16 text-center">
-            <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7">
-              {FOUNDERS.map((founder, i) => (
-                <FounderCard key={`${founder.name}-${i}`} founder={founder} index={i} />
-              ))}
-            </div>
-          </div>
-        )}
 
         <div className="border-t border-navy/10 pt-4">
           {FORMER_COHORTS.map((cohort, i) => (
