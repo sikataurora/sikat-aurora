@@ -1576,6 +1576,43 @@ function AboutPage({ onNavigate, onOpenModal }) {
         </Container>
       </Reveal>
 
+      {/* 8 — Official registration and contact details */}
+      <Reveal id="organization-details" className="bg-white py-16 lg:py-24">
+        <Container className="max-w-4xl">
+          <SectionHeading
+            eyebrow="Official Organization Details"
+            title="Registration, address, and contact"
+            lead="Síkat-Aurora is a registered non-stock, nonprofit corporation in the Philippines. sikataurora.org is its official website, owned and operated by Sikat-Aurora Inc."
+            className="mb-10"
+            leadClassName="max-w-none"
+          />
+          <dl className="grid gap-x-10 border-t border-navy/15 sm:grid-cols-2">
+            {[
+              { k: "Registered name", v: "Sikat-Aurora Inc." },
+              { k: "Registered with", v: "Securities and Exchange Commission (SEC), Republic of the Philippines" },
+              { k: "SEC Company Reg. No.", v: "2025030194739-03" },
+              { k: "Date of incorporation", v: "March 24, 2025 (non-stock corporation)" },
+              { k: "Principal office", v: "440 Aurora Street, Barangay I (Pob.), Baler, Aurora 3200, Philippines" },
+              { k: "Official website", v: "sikataurora.org", href: "https://sikataurora.org" },
+              { k: "Email", v: "sikataurora@gmail.com", href: "mailto:sikataurora@gmail.com" },
+            ].map((d) => (
+              <div key={d.k} className="border-b border-navy/15 py-5">
+                <dt className="text-[0.7rem] font-bold uppercase tracking-[0.1em] text-primary">{d.k}</dt>
+                <dd className="mt-1.5 break-words text-[0.98rem] leading-relaxed text-navy">
+                  {d.href ? (
+                    <a href={d.href} className="font-semibold text-navy underline decoration-navy/30 underline-offset-4 hover:text-primary">
+                      {d.v}
+                    </a>
+                  ) : (
+                    d.v
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </Container>
+      </Reveal>
+
       <FinalCTA onNavigate={onNavigate} onOpenModal={onOpenModal} />
     </>
   );
@@ -3404,6 +3441,14 @@ function Footer() {
             <p className="mb-5 max-w-[36ch] text-[0.82rem] leading-relaxed text-white/55">
               A youth-led nonprofit in Baler, Aurora — where the sun rises first.
             </p>
+            <p className="max-w-[40ch] text-[0.78rem] leading-relaxed text-white/55">
+              Registered with the Securities and Exchange Commission (SEC) as{" "}
+              <span className="text-white/80">Sikat-Aurora Inc.</span>, a non-stock corporation — SEC Company Reg. No.{" "}
+              <span className="whitespace-nowrap text-white/80">2025030194739-03</span>.
+            </p>
+            <p className="mt-2 max-w-[40ch] text-[0.78rem] leading-relaxed text-white/55">
+              <span className="text-white/80">sikataurora.org</span> is the official website owned and operated by Sikat-Aurora Inc.
+            </p>
           </div>
 
           <nav aria-label="Footer — explore pages">
@@ -3438,9 +3483,10 @@ function Footer() {
 
           <div>
             <h4 className="mb-4 text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-white/90">Contact &amp; Social</h4>
-            <p className="mb-1.5 flex items-center gap-2 text-[0.8rem]">
-              <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" /> Baler, Aurora, Philippines
-            </p>
+            <address className="mb-1.5 flex items-start gap-2 text-[0.8rem] not-italic leading-relaxed">
+              <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span>440 Aurora Street, Barangay I (Pob.), Baler, Aurora 3200, Philippines</span>
+            </address>
             <a
               href="mailto:sikataurora@gmail.com"
               className="mb-4 inline-flex items-center gap-2 rounded-md text-[0.8rem] text-white/60 no-underline transition-colors duration-150 hover:text-white"
