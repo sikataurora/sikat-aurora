@@ -1594,7 +1594,7 @@ function AboutPage({ onNavigate, onOpenModal }) {
               { k: "Date of incorporation", v: "March 24, 2025 (non-stock corporation)" },
               { k: "Principal office", v: "440 Aurora Street, Barangay I (Pob.), Baler, Aurora 3200, Philippines" },
               { k: "Official website", v: "sikataurora.org", href: "https://sikataurora.org" },
-              { k: "Email", v: "sikataurora@gmail.com", href: "mailto:sikataurora@gmail.com" },
+              { k: "Email", v: "contact@sikataurora.org", href: "mailto:contact@sikataurora.org" },
             ].map((d) => (
               <div key={d.k} className="border-b border-navy/15 py-5">
                 <dt className="text-[0.7rem] font-bold uppercase tracking-[0.1em] text-primary">{d.k}</dt>
@@ -3399,9 +3399,7 @@ function FinalCTA({ onNavigate, onOpenModal }) {
             Volunteer
           </Btn>
           <Btn
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=sikataurora@gmail.com"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="mailto:contact@sikataurora.org"
             variant="onDark"
             className="px-8"
           >
@@ -3488,10 +3486,10 @@ function Footer() {
               <span>440 Aurora Street, Barangay I (Pob.), Baler, Aurora 3200, Philippines</span>
             </address>
             <a
-              href="mailto:sikataurora@gmail.com"
+              href="mailto:contact@sikataurora.org"
               className="mb-4 inline-flex items-center gap-2 rounded-md text-[0.8rem] text-white/60 no-underline transition-colors duration-150 hover:text-white"
             >
-              <Mail className="h-3.5 w-3.5 shrink-0" aria-hidden="true" /> sikataurora@gmail.com
+              <Mail className="h-3.5 w-3.5 shrink-0" aria-hidden="true" /> contact@sikataurora.org
             </a>
             <div className="flex gap-2">
               <a
@@ -3704,7 +3702,7 @@ function PrivacyPage({ onNavigate, onOpenModal }) {
                 Where consent cannot be verified, identifiable photographs or videos of the child should not be published.
               </p>
               <p className="text-sm leading-relaxed sm:text-base">
-                A parent, legal guardian, or authorized representative may request the review or removal of a child’s photograph or video by emailing <a href="mailto:sikataurora@gmail.com" className="text-primary underline">sikataurora@gmail.com</a> and providing enough information to identify the content.
+                A parent, legal guardian, or authorized representative may request the review or removal of a child’s photograph or video by emailing <a href="mailto:contact@sikataurora.org" className="text-primary underline">contact@sikataurora.org</a> and providing enough information to identify the content.
               </p>
               <p className="text-sm leading-relaxed sm:text-base">
                 Removal requests will be reviewed promptly. We will make reasonable efforts to remove the content from platforms under our control, although previously shared or independently copied content may remain outside our direct control.
@@ -3832,7 +3830,7 @@ function PrivacyPage({ onNavigate, onOpenModal }) {
               <div className="mt-2 text-sm leading-relaxed sm:text-base">
                 <p className="font-semibold text-navy">Síkat-Aurora Inc.</p>
                 <p>Baler, Aurora, Philippines</p>
-                <p>Email: <a href="mailto:sikataurora@gmail.com" className="text-primary font-semibold underline">sikataurora@gmail.com</a></p>
+                <p>Email: <a href="mailto:contact@sikataurora.org" className="text-primary font-semibold underline">contact@sikataurora.org</a></p>
               </div>
               <p className="text-sm leading-relaxed sm:text-base pt-1">
                 Please provide sufficient information for us to verify your identity and locate the relevant record. We may request additional verification to protect the information from unauthorized disclosure.
@@ -4038,7 +4036,7 @@ function TermsPage({ onNavigate, onOpenModal }) {
                 <li>A refund is required by applicable law or payment-provider rules</li>
               </ul>
               <p className="text-sm leading-relaxed sm:text-base pt-1">
-                Requests should be sent to <a href="mailto:sikataurora@gmail.com" className="text-primary font-semibold underline">sikataurora@gmail.com</a> as soon as reasonably possible and should include the donor’s name, email address, transaction date, amount, and transaction reference.
+                Requests should be sent to <a href="mailto:contact@sikataurora.org" className="text-primary font-semibold underline">contact@sikataurora.org</a> as soon as reasonably possible and should include the donor’s name, email address, transaction date, amount, and transaction reference.
               </p>
               <p className="text-sm leading-relaxed sm:text-base">
                 Approved refunds may be reduced by nonrefundable charges imposed by banks or payment processors, where legally permitted.
@@ -4083,7 +4081,7 @@ function TermsPage({ onNavigate, onOpenModal }) {
                 Sharing a direct link to an official Síkat-Aurora Inc. webpage or social-media post is permitted, provided the content is not altered or presented misleadingly.
               </p>
               <p className="text-sm leading-relaxed sm:text-base">
-                A parent, legal guardian, or authorized representative may request the review or removal of a child’s photograph or video by contacting <a href="mailto:sikataurora@gmail.com" className="text-primary font-semibold underline">sikataurora@gmail.com</a>.
+                A parent, legal guardian, or authorized representative may request the review or removal of a child’s photograph or video by contacting <a href="mailto:contact@sikataurora.org" className="text-primary font-semibold underline">contact@sikataurora.org</a>.
               </p>
               <p className="text-sm leading-relaxed sm:text-base">
                 Síkat-Aurora Inc. will make reasonable efforts to remove approved content from platforms and accounts under its control. However, it may not be able to remove copies that have already been downloaded, independently reposted, archived, or distributed by third parties.
@@ -4170,7 +4168,7 @@ function TermsPage({ onNavigate, onOpenModal }) {
                 Impact figures may be based on organizational records, attendance reports, partner confirmations, funding reports, and reasonable estimates available at the time of publication.
               </p>
               <p className="text-sm leading-relaxed sm:text-base">
-                Any correction request concerning a published story, figure, name, photograph, or program detail may be sent to <a href="mailto:sikataurora@gmail.com" className="text-primary font-semibold underline">sikataurora@gmail.com</a>.
+                Any correction request concerning a published story, figure, name, photograph, or program detail may be sent to <a href="mailto:contact@sikataurora.org" className="text-primary font-semibold underline">contact@sikataurora.org</a>.
               </p>
             </div>
 
@@ -4204,7 +4202,7 @@ function TermsPage({ onNavigate, onOpenModal }) {
                 Users are responsible for maintaining appropriate security protections on their own devices and internet connections.
               </p>
               <p className="text-sm leading-relaxed sm:text-base">
-                Security concerns, suspected vulnerabilities, fraudulent messages, or misuse of the organization’s identity should be reported privately to <a href="mailto:sikataurora@gmail.com" className="text-primary font-semibold underline">sikataurora@gmail.com</a>. Users should not publicly disclose a security vulnerability before the organization has had a reasonable opportunity to investigate it.
+                Security concerns, suspected vulnerabilities, fraudulent messages, or misuse of the organization’s identity should be reported privately to <a href="mailto:contact@sikataurora.org" className="text-primary font-semibold underline">contact@sikataurora.org</a>. Users should not publicly disclose a security vulnerability before the organization has had a reasonable opportunity to investigate it.
               </p>
             </div>
 
@@ -4273,7 +4271,7 @@ function TermsPage({ onNavigate, onOpenModal }) {
               <div className="mt-2 text-sm leading-relaxed sm:text-base">
                 <p className="font-semibold text-navy">Síkat-Aurora Inc.</p>
                 <p>Baler, Aurora, Philippines</p>
-                <p>Email: <a href="mailto:sikataurora@gmail.com" className="text-primary font-semibold underline">sikataurora@gmail.com</a></p>
+                <p>Email: <a href="mailto:contact@sikataurora.org" className="text-primary font-semibold underline">contact@sikataurora.org</a></p>
               </div>
             </div>
 
@@ -4323,7 +4321,7 @@ function TermsPage({ onNavigate, onOpenModal }) {
               <div className="mt-2 text-sm leading-relaxed sm:text-base">
                 <p className="font-semibold text-navy">Síkat-Aurora Inc.</p>
                 <p>Baler, Aurora, Philippines</p>
-                <p>Email: <a href="mailto:sikataurora@gmail.com" className="text-primary font-semibold underline">sikataurora@gmail.com</a></p>
+                <p>Email: <a href="mailto:contact@sikataurora.org" className="text-primary font-semibold underline">contact@sikataurora.org</a></p>
               </div>
             </div>
           </div>
