@@ -3395,7 +3395,7 @@ function FinalCTA({ onNavigate, onOpenModal }) {
           <Btn to="/donate" className="px-8">
             Donate
           </Btn>
-          <Btn onClick={onOpenModal} variant="onDark" className="px-8">
+          <Btn href="https://volunteers.sikataurora.org" variant="onDark" className="px-8">
             Volunteer
           </Btn>
           <Btn
